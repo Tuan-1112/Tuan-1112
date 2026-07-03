@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Nguyen Minh Tuan 👋
 
-<!--
-**Tuan-1112/Tuan-1112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Software Engineering Student at FPT University
 
-Here are some ideas to get you started:
+I am passionate about Backend Development and Web Applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- Java
+- Spring Boot
+- Spring Security
+- Hibernate/JPA
+- SQL Server
+- MySQL
+- Git & GitHub
+
+### Featured Projects
+
+#### FLearn - Flipped Learning Platform
+Online learning platform supporting the Flipped Learning model.
+
+#### Community Forum System
+Community discussion platform with role-based access control.
+
+#### SchoolBus Management System
+School transportation management system.
+
+### Contact
+
+📧 Email: minhntuan111205@gmail.com
+
+🔗 GitHub: https://github.com/Tuan-1112
